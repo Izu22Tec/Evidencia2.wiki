@@ -1,0 +1,1 @@
+![Diagrama de clase](https://github.com/Izu22Tec/Evidencia2/blob/main/img/Diagrama%20de%20clases.jpg)
