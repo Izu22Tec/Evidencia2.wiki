@@ -38,7 +38,7 @@ feature/* → ramas por funcionalidad.
 Flujo típico:
 
 git checkout -b feature/crear_cita
-# ... commits ...
+
 git checkout develop
 git merge --no-ff feature/crear_cita
 git push
